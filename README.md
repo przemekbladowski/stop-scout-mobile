@@ -1,43 +1,37 @@
 <div align="center">
 
-# 🚌 Stop Scout
+<img src="docs/logo.png" width="120" alt="Stop Scout"/>
 
-### Odjazdy ZTM Gdańsk w Twojej kieszeni — na żywo, na mapie, offline.
+# Stop Scout
 
-[![Expo SDK](https://img.shields.io/badge/Expo-58-000020?logo=expo&logoColor=white)](https://expo.dev)
-[![React Native](https://img.shields.io/badge/React%20Native-0.88-61DAFB?logo=react&logoColor=black)](https://reactnative.dev)
-[![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org)
+### Na żywo. Na mapie. Offline.
+
+Szybka, ładna aplikacja do odjazdów komunikacji miejskiej **ZTM Gdańsk** —
+z mapą przystanków, ulubionymi i kontem użytkownika.
+
+[![Release](https://img.shields.io/badge/build-APK%20gotowy-3fb950?logo=android&logoColor=white)](https://expo.dev/artifacts/eas/aSflZqdF1soIIxhZTZdQzLXtHeL1MUXkJ0Zr0BaMjLw.apk)
 [![Tests](https://img.shields.io/badge/testy-19%20passing-3fb950?logo=jest&logoColor=white)](#-testy)
-[![Architecture](https://img.shields.io/badge/architektura-Clean%20%2B%20DDD-8957e5)](#-architektura)
+[![Expo](https://img.shields.io/badge/Expo-58-000020?logo=expo&logoColor=white)](https://expo.dev)
+[![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org)
+[![Architecture](https://img.shields.io/badge/Clean%20Architecture-%2B%20DDD-8957e5)](#-architektura)
+<br/>
+![Platform](https://img.shields.io/badge/Android-·%20iOS-555?logo=android&logoColor=white)
 
-**[⬇️ Pobierz APK (Android)](https://expo.dev/artifacts/eas/aSflZqdF1soIIxhZTZdQzLXtHeL1MUXkJ0Zr0BaMjLw.apk)** · [📦 Szczegóły builda](https://expo.dev/accounts/bladyyyy/projects/stop-scout-mobile/builds/fbc54485-bf00-4f84-8153-64f276ab9209)
+[**⬇️ Pobierz APK**](https://expo.dev/artifacts/eas/aSflZqdF1soIIxhZTZdQzLXtHeL1MUXkJ0Zr0BaMjLw.apk) · [✨ Funkcje](#-funkcje) · [📱 Zrzuty](#-zrzuty-ekranu) · [🏛️ Architektura](#-architektura) · [🧪 Testy](#-testy) · [📦 Build](#-build-apk)
+
+<br/>
+
+<img src="docs/hero.png" width="880" alt="Stop Scout — odjazdy ZTM na żywo i na mapie"/>
 
 </div>
 
 ---
 
-Stop Scout pokazuje najbliższe odjazdy komunikacji miejskiej w Trójmieście,
-nanosi przystanki na interaktywną mapę i pozwala zapisać ulubione — także bez
-zasięgu, bo dane przystanków trzyma lokalnie. Zbudowany w czystej architekturze
+Stop Scout pokazuje najbliższe odjazdy w Trójmieście, nanosi przystanki na
+interaktywną mapę i pozwala zapisać ulubione — także bez zasięgu, bo dane
+przystanków trzyma lokalnie. Zbudowany w czystej architekturze
 (**Clean Architecture + taktyczne DDD**), z pełnym podziałem na domenę,
 przypadki użycia i infrastrukturę.
-
-## 📱 Zrzuty ekranu
-
-<div align="center">
-<table>
-  <tr>
-    <td align="center"><img src="docs/screenshots/01-odjazdy.png" width="200"/><br/><sub><b>Synchronizacja + wyszukiwarka</b></sub></td>
-    <td align="center"><img src="docs/screenshots/02-mapa.png" width="200"/><br/><sub><b>Mapa przystanków</b></sub></td>
-    <td align="center"><img src="docs/screenshots/03-popup.png" width="200"/><br/><sub><b>Dodawanie do ulubionych</b></sub></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="docs/screenshots/04-gps.png" width="200"/><br/><sub><b>Lokalizacja GPS</b></sub></td>
-    <td align="center"><img src="docs/screenshots/05-konto.png" width="200"/><br/><sub><b>Konto i ulubione</b></sub></td>
-    <td align="center"><sub>🚍<br/>Gdańsk • Gdynia • Sopot</sub></td>
-  </tr>
-</table>
-</div>
 
 ## ✨ Funkcje
 
@@ -55,10 +49,28 @@ przypadki użycia i infrastrukturę.
   cache-first); ulubione z **optymistycznym UI** (natychmiastowa zmiana,
   zapis w tle, rollback przy błędzie).
 
+## 📱 Zrzuty ekranu
+
+<div align="center">
+<table>
+  <tr>
+    <td align="center"><img src="docs/screenshots/01-odjazdy.png" width="190"/><br/><sub><b>Synchronizacja + wyszukiwarka</b></sub></td>
+    <td align="center"><img src="docs/screenshots/02-mapa.png" width="190"/><br/><sub><b>Mapa przystanków</b></sub></td>
+    <td align="center"><img src="docs/screenshots/03-popup.png" width="190"/><br/><sub><b>Dodawanie do ulubionych</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/04-gps.png" width="190"/><br/><sub><b>Lokalizacja GPS</b></sub></td>
+    <td align="center"><img src="docs/screenshots/05-konto.png" width="190"/><br/><sub><b>Konto i ulubione</b></sub></td>
+    <td align="center"><sub>🚍<br/>Gdańsk · Gdynia · Sopot</sub></td>
+  </tr>
+</table>
+</div>
+
 ## 🧰 Stack
 
 <p>
 <img src="https://img.shields.io/badge/Expo%20Router-000?logo=expo&logoColor=fff"/>
+<img src="https://img.shields.io/badge/React%20Native-61DAFB?logo=react&logoColor=000"/>
 <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff"/>
 <img src="https://img.shields.io/badge/Zustand-443e38"/>
 <img src="https://img.shields.io/badge/expo--sqlite-003B57?logo=sqlite&logoColor=fff"/>
@@ -67,17 +79,6 @@ przypadki użycia i infrastrukturę.
 <img src="https://img.shields.io/badge/Jest-C21325?logo=jest&logoColor=fff"/>
 <img src="https://img.shields.io/badge/EAS%20Build-000?logo=expo&logoColor=fff"/>
 </p>
-
-| Obszar | Technologia |
-|---|---|
-| Framework | Expo SDK 58 · React Native 0.88 · Expo Router |
-| Stan globalny | Zustand |
-| Baza lokalna | expo-sqlite |
-| Hasła | bcryptjs + expo-crypto (RNG fallback dla Hermes) |
-| Mapa | react-native-webview + Leaflet + OpenStreetMap |
-| Lokalizacja | expo-location |
-| Testy | Jest (jest-expo) |
-| Build | EAS Build (APK) |
 
 ## 🏛️ Architektura
 
@@ -127,14 +128,14 @@ Zeskanuj kod QR w aplikacji **Expo Go** (iOS/Android) lub uruchom w symulatorze
 npm test
 ```
 
-Testy jednostkowe pokrywają logikę domenową: granice i formatowanie opóźnień
-(`DepartureDelay`), normalizację numerów linii (`RouteNumber`) oraz przypadek
-użycia odjazdów na żywo (`GetLiveDeparturesUseCase`) z zamrożonym zegarem.
-
 ```
 Test Suites: 3 passed, 3 total
 Tests:       19 passed, 19 total
 ```
+
+Testy jednostkowe pokrywają logikę domenową: granice i formatowanie opóźnień
+(`DepartureDelay`), normalizację numerów linii (`RouteNumber`) oraz przypadek
+użycia odjazdów na żywo (`GetLiveDeparturesUseCase`) z zamrożonym zegarem.
 
 ## 📦 Build APK
 
