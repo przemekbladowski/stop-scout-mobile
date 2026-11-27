@@ -10,16 +10,16 @@
 favourites and user accounts.
 
 [![Release](https://img.shields.io/badge/build-APK%20ready-3fb950?logo=android&logoColor=white)](https://expo.dev/artifacts/eas/224rceR_lenIhm1LMQYLBxLSr6yJ5tZu6F-mwaU9bkI.apk)
-[![Tests](https://img.shields.io/badge/tests-19%20passing-3fb950?logo=jest&logoColor=white)](#-tests)
+[![Tests](https://img.shields.io/badge/tests-19%20passing-3fb950?logo=jest&logoColor=white)](#tests)
 [![Expo](https://img.shields.io/badge/Expo-58-000020?logo=expo&logoColor=white)](https://expo.dev)
 [![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org)
-[![Architecture](https://img.shields.io/badge/Clean%20Architecture-%2B%20DDD-8957e5)](#-architecture)
+[![Architecture](https://img.shields.io/badge/Clean%20Architecture-%2B%20DDD-8957e5)](#architecture)
 <br/>
 ![Platform](https://img.shields.io/badge/Android-·%20iOS-555?logo=android&logoColor=white)
 
-[**⬇️ Download APK**](https://expo.dev/artifacts/eas/224rceR_lenIhm1LMQYLBxLSr6yJ5tZu6F-mwaU9bkI.apk) · [✨ Features](#-features) · [📱 Screenshots](#-screenshots) · [🏛️ Architecture](#-architecture) · [🧪 Tests](#-tests) · [📦 Build](#-build-apk)
+[**Download APK**](https://expo.dev/artifacts/eas/224rceR_lenIhm1LMQYLBxLSr6yJ5tZu6F-mwaU9bkI.apk) · [Features](#features) · [Screenshots](#screenshots) · [Architecture](#architecture) · [Tests](#tests) · [Build](#build-apk)
 
-<sub>🌐 <b>English</b> · <a href="README.md">Polski</a></sub>
+<sub><b>English</b> · <a href="README.md">Polski</a></sub>
 
 <br/>
 
@@ -33,28 +33,32 @@ Departures across the Tri-City area, stops on a map and favourites with notes.
 Stops are kept in a local database (SQLite), so the app works offline too.
 The code follows **Clean Architecture + DDD** (domain, use cases, infrastructure).
 
-## 🎬 Demo
+## Demo
 
-<a href="https://github.com/przemekbladowski/stop-scout-mobile/raw/main/docs/demo.mp4"><img src="docs/demo.gif" width="240" alt="Demo Stop Scout"/></a>
+<div align="center">
 
-▶️ **[Watch the demo (36 s)](https://github.com/przemekbladowski/stop-scout-mobile/raw/main/docs/demo.mp4)** — stop sync, map, adding favourites and GPS location.
+<a href="https://github.com/przemekbladowski/stop-scout-mobile/raw/main/docs/demo.mp4"><img src="docs/demo.gif" width="260" alt="Demo Stop Scout"/></a>
 
-## ✨ Features
+**[Watch the full video (36 s)](https://github.com/przemekbladowski/stop-scout-mobile/raw/main/docs/demo.mp4)** — stop sync, map, adding favourites and GPS location.
 
-- 🕒 **Live departures** — search stops and see the nearest departures from the
+</div>
+
+## Features
+
+- **Live departures** — search stops and see the nearest departures from the
   ZTM API. Delays are colour-coded and categorised (on time / minor / major with
   a pulsing animation); route numbers are normalised from the operator prefix
   (`10177` → `177`).
-- 🗺️ **Interactive map** — Leaflet + OpenStreetMap, stop markers for the visible
+- **Interactive map** — Leaflet + OpenStreetMap, stop markers for the visible
   area (SQL `BETWEEN` range query, markers from zoom 15), add to favourites
   straight from the popup.
-- 📍 **"Locate me" GPS** — centres the map on your position (expo-location).
-- ⭐ **Favourites & account** — register/sign in (passwords hashed with `bcrypt`,
+- **"Locate me" GPS** — centres the map on your position (expo-location).
+- **Favourites & account** — register/sign in (passwords hashed with `bcrypt`,
   data in SQLite), favourite stops with notes, a live counter.
-- 📴 **Offline-first** — stops cached in SQLite (cache-first sync); favourites
+- **Offline-first** — stops cached in SQLite (cache-first sync); favourites
   with an **optimistic UI** (instant change, background save, rollback on error).
 
-## 📱 Screenshots
+## Screenshots
 
 <div align="center">
 <table>
@@ -71,7 +75,7 @@ The code follows **Clean Architecture + DDD** (domain, use cases, infrastructure
 </table>
 </div>
 
-## 🧰 Stack
+## Stack
 
 <p>
 <img src="https://img.shields.io/badge/Expo%20Router-000?logo=expo&logoColor=fff"/>
@@ -85,7 +89,7 @@ The code follows **Clean Architecture + DDD** (domain, use cases, infrastructure
 <img src="https://img.shields.io/badge/EAS%20Build-000?logo=expo&logoColor=fff"/>
 </p>
 
-## 🏛️ Architecture
+## Architecture
 
 The domain knows nothing about the framework — the UI and use cases depend on
 **interfaces**, not concrete classes (Dependency Inversion). The only place that
@@ -114,7 +118,7 @@ src/
 > value objects are immutable, compare by value and validate themselves in the
 > constructor.
 
-## 🚀 Getting started
+## Getting started
 
 Requires Node LTS.
 
@@ -127,7 +131,7 @@ Scan the QR code in **Expo Go** (iOS/Android) or run in a simulator
 (`i` — iOS, `a` — Android). On the **Departures** tab, tap
 **Synchronizuj przystanki ZTM** first to download stop data into the local DB.
 
-## 🧪 Tests
+## Tests
 
 ```bash
 npm test
@@ -142,7 +146,7 @@ Unit tests cover the domain logic: delay boundaries and formatting
 (`DepartureDelay`), route-number normalisation (`RouteNumber`) and the live
 departures use case (`GetLiveDeparturesUseCase`) with a frozen clock.
 
-## 📦 Build APK
+## Build APK
 
 ```bash
 npx eas-cli@latest build -p android --profile preview
@@ -151,7 +155,7 @@ npx eas-cli@latest build -p android --profile preview
 The `preview` profile in `eas.json` builds an installable `.apk`.
 Ready build: **[⬇️ download APK](https://expo.dev/artifacts/eas/224rceR_lenIhm1LMQYLBxLSr6yJ5tZu6F-mwaU9bkI.apk)**.
 
-## 🗂️ Data source
+## Data source
 
 - Stops: `stops.json` — open **ZTM Gdańsk** (TRISTAR) data
 - Live departures: ZTM `delays` endpoint (ISO-8601 UTC times)
@@ -159,7 +163,7 @@ Ready build: **[⬇️ download APK](https://expo.dev/artifacts/eas/224rceR_lenI
 API URLs live in one place: [`src/infrastructure/api/ztmEndpoints.ts`](src/infrastructure/api/ztmEndpoints.ts).
 Maps: © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors.
 
-## 📄 License
+## License
 
 See the [LICENSE](LICENSE) file.
 

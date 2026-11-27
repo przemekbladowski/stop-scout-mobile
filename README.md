@@ -10,16 +10,16 @@ Odjazdy komunikacji miejskiej **ZTM Gdańsk** — z mapą przystanków,
 ulubionymi i kontem użytkownika.
 
 [![Release](https://img.shields.io/badge/build-APK%20gotowy-3fb950?logo=android&logoColor=white)](https://expo.dev/artifacts/eas/224rceR_lenIhm1LMQYLBxLSr6yJ5tZu6F-mwaU9bkI.apk)
-[![Tests](https://img.shields.io/badge/testy-19%20passing-3fb950?logo=jest&logoColor=white)](#-testy)
+[![Tests](https://img.shields.io/badge/testy-19%20passing-3fb950?logo=jest&logoColor=white)](#testy)
 [![Expo](https://img.shields.io/badge/Expo-58-000020?logo=expo&logoColor=white)](https://expo.dev)
 [![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org)
-[![Architecture](https://img.shields.io/badge/Clean%20Architecture-%2B%20DDD-8957e5)](#-architektura)
+[![Architecture](https://img.shields.io/badge/Clean%20Architecture-%2B%20DDD-8957e5)](#architektura)
 <br/>
 ![Platform](https://img.shields.io/badge/Android-·%20iOS-555?logo=android&logoColor=white)
 
-[**⬇️ Pobierz APK**](https://expo.dev/artifacts/eas/224rceR_lenIhm1LMQYLBxLSr6yJ5tZu6F-mwaU9bkI.apk) · [✨ Funkcje](#-funkcje) · [📱 Zrzuty](#-zrzuty-ekranu) · [🏛️ Architektura](#-architektura) · [🧪 Testy](#-testy) · [📦 Build](#-build-apk)
+[**Pobierz APK**](https://expo.dev/artifacts/eas/224rceR_lenIhm1LMQYLBxLSr6yJ5tZu6F-mwaU9bkI.apk) · [Funkcje](#funkcje) · [Zrzuty](#zrzuty-ekranu) · [Architektura](#architektura) · [Testy](#testy) · [Build](#build-apk)
 
-<sub>🌐 <b>Polski</b> · <a href="README.en.md">English</a></sub>
+<sub><b>Polski</b> · <a href="README.en.md">English</a></sub>
 
 <br/>
 
@@ -34,29 +34,33 @@ są trzymane w lokalnej bazie (SQLite), więc aplikacja działa też bez zasięg
 Kod podzielony według **Clean Architecture + DDD** (domena, przypadki użycia,
 infrastruktura).
 
-## 🎬 Demo
+## Demo
 
-<a href="https://github.com/przemekbladowski/stop-scout-mobile/raw/main/docs/demo.mp4"><img src="docs/demo.gif" width="240" alt="Demo Stop Scout"/></a>
+<div align="center">
 
-▶️ **[Obejrzyj demo (36 s)](https://github.com/przemekbladowski/stop-scout-mobile/raw/main/docs/demo.mp4)** — synchronizacja przystanków, mapa, dodawanie ulubionych i lokalizacja GPS.
+<a href="https://github.com/przemekbladowski/stop-scout-mobile/raw/main/docs/demo.mp4"><img src="docs/demo.gif" width="260" alt="Demo Stop Scout"/></a>
 
-## ✨ Funkcje
+**[Obejrzyj pełne wideo (36 s)](https://github.com/przemekbladowski/stop-scout-mobile/raw/main/docs/demo.mp4)** — synchronizacja przystanków, mapa, dodawanie ulubionych i lokalizacja GPS.
 
-- 🕒 **Odjazdy na żywo** — wyszukiwarka przystanków i lista najbliższych
+</div>
+
+## Funkcje
+
+- **Odjazdy na żywo** — wyszukiwarka przystanków i lista najbliższych
   odjazdów z API ZTM. Opóźnienia z kolorami i kategorią (na czas / lekkie /
   duże z pulsującą animacją), numery linii znormalizowane z prefiksu operatora
   (`10177` → `177`).
-- 🗺️ **Interaktywna mapa** — Leaflet + OpenStreetMap, markery przystanków z
+- **Interaktywna mapa** — Leaflet + OpenStreetMap, markery przystanków z
   widocznego obszaru (zapytanie zakresowe SQL `BETWEEN`, markery od zoomu 15),
   dodawanie do ulubionych prosto z popupu.
-- 📍 **GPS „pokaż mnie"** — wyśrodkowanie mapy na Twojej pozycji (expo-location).
-- ⭐ **Ulubione i konto** — rejestracja/logowanie (hasła hashowane `bcrypt`,
+- **GPS „pokaż mnie"** — wyśrodkowanie mapy na Twojej pozycji (expo-location).
+- **Ulubione i konto** — rejestracja/logowanie (hasła hashowane `bcrypt`,
   dane w SQLite), ulubione przystanki z notatkami, licznik na żywo.
-- 📴 **Offline-first** — przystanki cache'owane w SQLite (synchronizacja
+- **Offline-first** — przystanki cache'owane w SQLite (synchronizacja
   cache-first); ulubione z **optymistycznym UI** (natychmiastowa zmiana,
   zapis w tle, rollback przy błędzie).
 
-## 📱 Zrzuty ekranu
+## Zrzuty ekranu
 
 <div align="center">
 <table>
@@ -73,7 +77,7 @@ infrastruktura).
 </table>
 </div>
 
-## 🧰 Stack
+## Stack
 
 <p>
 <img src="https://img.shields.io/badge/Expo%20Router-000?logo=expo&logoColor=fff"/>
@@ -87,7 +91,7 @@ infrastruktura).
 <img src="https://img.shields.io/badge/EAS%20Build-000?logo=expo&logoColor=fff"/>
 </p>
 
-## 🏛️ Architektura
+## Architektura
 
 Domena nie wie nic o frameworku — UI i przypadki użycia zależą od **interfejsów**,
 nie od konkretnych klas (Dependency Inversion). Jedynym miejscem, które spina
@@ -116,7 +120,7 @@ src/
 > value objecty są niemutowalne, porównują się przez wartość i walidują się
 > w konstruktorze.
 
-## 🚀 Uruchomienie
+## Uruchomienie
 
 Wymagany Node LTS.
 
@@ -129,7 +133,7 @@ Zeskanuj kod QR w aplikacji **Expo Go** (iOS/Android) lub uruchom w symulatorze
 (`i` — iOS, `a` — Android). W zakładce **Odjazdy** kliknij najpierw
 **Synchronizuj przystanki ZTM**, aby pobrać dane do lokalnej bazy.
 
-## 🧪 Testy
+## Testy
 
 ```bash
 npm test
@@ -144,7 +148,7 @@ Testy jednostkowe pokrywają logikę domenową: granice i formatowanie opóźnie
 (`DepartureDelay`), normalizację numerów linii (`RouteNumber`) oraz przypadek
 użycia odjazdów na żywo (`GetLiveDeparturesUseCase`) z zamrożonym zegarem.
 
-## 📦 Build APK
+## Build APK
 
 ```bash
 npx eas-cli@latest build -p android --profile preview
@@ -153,7 +157,7 @@ npx eas-cli@latest build -p android --profile preview
 Profil `preview` w `eas.json` buduje instalowalny plik `.apk`.
 Gotowy build: **[⬇️ pobierz APK](https://expo.dev/artifacts/eas/224rceR_lenIhm1LMQYLBxLSr6yJ5tZu6F-mwaU9bkI.apk)**.
 
-## 🗂️ Źródło danych
+## Źródło danych
 
 - Przystanki: `stops.json` — otwarte dane **ZTM Gdańsk** (TRISTAR)
 - Odjazdy na żywo: endpoint `delays` ZTM (czasy w ISO-8601 UTC)
@@ -161,7 +165,7 @@ Gotowy build: **[⬇️ pobierz APK](https://expo.dev/artifacts/eas/224rceR_lenI
 Adresy API w jednym miejscu: [`src/infrastructure/api/ztmEndpoints.ts`](src/infrastructure/api/ztmEndpoints.ts).
 Mapy: © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors.
 
-## 📄 Licencja
+## Licencja
 
 Zobacz plik [LICENSE](LICENSE).
 
