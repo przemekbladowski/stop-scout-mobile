@@ -9,7 +9,7 @@
 **Gdańsk public transport (ZTM)** departures — with a stop map,
 favourites and user accounts.
 
-[![Release](https://img.shields.io/badge/build-APK%20ready-3fb950?logo=android&logoColor=white)](https://expo.dev/artifacts/eas/aSflZqdF1soIIxhZTZdQzLXtHeL1MUXkJ0Zr0BaMjLw.apk)
+[![Release](https://img.shields.io/badge/build-APK%20ready-3fb950?logo=android&logoColor=white)](https://expo.dev/artifacts/eas/224rceR_lenIhm1LMQYLBxLSr6yJ5tZu6F-mwaU9bkI.apk)
 [![Tests](https://img.shields.io/badge/tests-19%20passing-3fb950?logo=jest&logoColor=white)](#-tests)
 [![Expo](https://img.shields.io/badge/Expo-58-000020?logo=expo&logoColor=white)](https://expo.dev)
 [![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org)
@@ -17,7 +17,7 @@ favourites and user accounts.
 <br/>
 ![Platform](https://img.shields.io/badge/Android-·%20iOS-555?logo=android&logoColor=white)
 
-[**⬇️ Download APK**](https://expo.dev/artifacts/eas/aSflZqdF1soIIxhZTZdQzLXtHeL1MUXkJ0Zr0BaMjLw.apk) · [✨ Features](#-features) · [📱 Screenshots](#-screenshots) · [🏛️ Architecture](#-architecture) · [🧪 Tests](#-tests) · [📦 Build](#-build-apk)
+[**⬇️ Download APK**](https://expo.dev/artifacts/eas/224rceR_lenIhm1LMQYLBxLSr6yJ5tZu6F-mwaU9bkI.apk) · [✨ Features](#-features) · [📱 Screenshots](#-screenshots) · [🏛️ Architecture](#-architecture) · [🧪 Tests](#-tests) · [📦 Build](#-build-apk)
 
 <sub>🌐 <b>English</b> · <a href="README.md">Polski</a></sub>
 
@@ -149,7 +149,7 @@ npx eas-cli@latest build -p android --profile preview
 ```
 
 The `preview` profile in `eas.json` builds an installable `.apk`.
-Ready build: **[⬇️ download APK](https://expo.dev/artifacts/eas/aSflZqdF1soIIxhZTZdQzLXtHeL1MUXkJ0Zr0BaMjLw.apk)**.
+Ready build: **[⬇️ download APK](https://expo.dev/artifacts/eas/224rceR_lenIhm1LMQYLBxLSr6yJ5tZu6F-mwaU9bkI.apk)**.
 
 ## 🗂️ Data source
 

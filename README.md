@@ -9,7 +9,7 @@
 Odjazdy komunikacji miejskiej **ZTM Gdańsk** — z mapą przystanków,
 ulubionymi i kontem użytkownika.
 
-[![Release](https://img.shields.io/badge/build-APK%20gotowy-3fb950?logo=android&logoColor=white)](https://expo.dev/artifacts/eas/aSflZqdF1soIIxhZTZdQzLXtHeL1MUXkJ0Zr0BaMjLw.apk)
+[![Release](https://img.shields.io/badge/build-APK%20gotowy-3fb950?logo=android&logoColor=white)](https://expo.dev/artifacts/eas/224rceR_lenIhm1LMQYLBxLSr6yJ5tZu6F-mwaU9bkI.apk)
 [![Tests](https://img.shields.io/badge/testy-19%20passing-3fb950?logo=jest&logoColor=white)](#-testy)
 [![Expo](https://img.shields.io/badge/Expo-58-000020?logo=expo&logoColor=white)](https://expo.dev)
 [![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org)
@@ -17,7 +17,7 @@ ulubionymi i kontem użytkownika.
 <br/>
 ![Platform](https://img.shields.io/badge/Android-·%20iOS-555?logo=android&logoColor=white)
 
-[**⬇️ Pobierz APK**](https://expo.dev/artifacts/eas/aSflZqdF1soIIxhZTZdQzLXtHeL1MUXkJ0Zr0BaMjLw.apk) · [✨ Funkcje](#-funkcje) · [📱 Zrzuty](#-zrzuty-ekranu) · [🏛️ Architektura](#-architektura) · [🧪 Testy](#-testy) · [📦 Build](#-build-apk)
+[**⬇️ Pobierz APK**](https://expo.dev/artifacts/eas/224rceR_lenIhm1LMQYLBxLSr6yJ5tZu6F-mwaU9bkI.apk) · [✨ Funkcje](#-funkcje) · [📱 Zrzuty](#-zrzuty-ekranu) · [🏛️ Architektura](#-architektura) · [🧪 Testy](#-testy) · [📦 Build](#-build-apk)
 
 <sub>🌐 <b>Polski</b> · <a href="README.en.md">English</a></sub>
 
@@ -151,7 +151,7 @@ npx eas-cli@latest build -p android --profile preview
 ```
 
 Profil `preview` w `eas.json` buduje instalowalny plik `.apk`.
-Gotowy build: **[⬇️ pobierz APK](https://expo.dev/artifacts/eas/aSflZqdF1soIIxhZTZdQzLXtHeL1MUXkJ0Zr0BaMjLw.apk)**.
+Gotowy build: **[⬇️ pobierz APK](https://expo.dev/artifacts/eas/224rceR_lenIhm1LMQYLBxLSr6yJ5tZu6F-mwaU9bkI.apk)**.
 
 ## 🗂️ Źródło danych
 
