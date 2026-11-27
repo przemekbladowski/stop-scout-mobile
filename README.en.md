@@ -6,8 +6,8 @@
 
 ### Live. On the map. Offline.
 
-A fast, polished app for **Gdańsk public transport (ZTM)** departures —
-with a stop map, favourites and user accounts.
+**Gdańsk public transport (ZTM)** departures — with a stop map,
+favourites and user accounts.
 
 [![Release](https://img.shields.io/badge/build-APK%20ready-3fb950?logo=android&logoColor=white)](https://expo.dev/artifacts/eas/aSflZqdF1soIIxhZTZdQzLXtHeL1MUXkJ0Zr0BaMjLw.apk)
 [![Tests](https://img.shields.io/badge/tests-19%20passing-3fb950?logo=jest&logoColor=white)](#-tests)
@@ -29,10 +29,16 @@ with a stop map, favourites and user accounts.
 
 ---
 
-Stop Scout shows the nearest departures across the Tri-City area, plots stops on
-an interactive map and lets you save favourites — even offline, because stop data
-is cached locally. Built with **Clean Architecture + tactical DDD**, fully split
-into domain, use cases and infrastructure.
+Departures across the Tri-City area, stops on a map and favourites with notes.
+Stops are kept in a local database (SQLite), so the app works offline too.
+The code follows **Clean Architecture + DDD** (domain, use cases, infrastructure).
+
+## 🎬 Demo
+
+<a href="docs/demo.mp4"><img src="docs/demo-poster.jpg" width="240" alt="Watch the demo"/></a>
+
+▶️ **[Watch the demo (36 s)](docs/demo.mp4)** — stop sync, map, adding
+favourites and GPS location.
 
 ## ✨ Features
 
@@ -54,14 +60,14 @@ into domain, use cases and infrastructure.
 <div align="center">
 <table>
   <tr>
-    <td align="center"><img src="docs/screenshots/01-odjazdy.png" width="190"/><br/><sub><b>Sync + search</b></sub></td>
+    <td align="center"><img src="docs/screenshots/01-odjazdy.png" width="190"/><br/><sub><b>Stop sync</b></sub></td>
     <td align="center"><img src="docs/screenshots/02-mapa.png" width="190"/><br/><sub><b>Stop map</b></sub></td>
     <td align="center"><img src="docs/screenshots/03-popup.png" width="190"/><br/><sub><b>Add to favourites</b></sub></td>
   </tr>
   <tr>
     <td align="center"><img src="docs/screenshots/04-gps.png" width="190"/><br/><sub><b>GPS location</b></sub></td>
     <td align="center"><img src="docs/screenshots/05-konto.png" width="190"/><br/><sub><b>Account & favourites</b></sub></td>
-    <td align="center"><sub>🚍<br/>Gdańsk · Gdynia · Sopot</sub></td>
+    <td align="center"><img src="docs/screenshots/06-szukaj.png" width="190"/><br/><sub><b>Stop search</b></sub></td>
   </tr>
 </table>
 </div>

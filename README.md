@@ -6,8 +6,8 @@
 
 ### Na żywo. Na mapie. Offline.
 
-Szybka, ładna aplikacja do odjazdów komunikacji miejskiej **ZTM Gdańsk** —
-z mapą przystanków, ulubionymi i kontem użytkownika.
+Odjazdy komunikacji miejskiej **ZTM Gdańsk** — z mapą przystanków,
+ulubionymi i kontem użytkownika.
 
 [![Release](https://img.shields.io/badge/build-APK%20gotowy-3fb950?logo=android&logoColor=white)](https://expo.dev/artifacts/eas/aSflZqdF1soIIxhZTZdQzLXtHeL1MUXkJ0Zr0BaMjLw.apk)
 [![Tests](https://img.shields.io/badge/testy-19%20passing-3fb950?logo=jest&logoColor=white)](#-testy)
@@ -29,11 +29,17 @@ z mapą przystanków, ulubionymi i kontem użytkownika.
 
 ---
 
-Stop Scout pokazuje najbliższe odjazdy w Trójmieście, nanosi przystanki na
-interaktywną mapę i pozwala zapisać ulubione — także bez zasięgu, bo dane
-przystanków trzyma lokalnie. Zbudowany w czystej architekturze
-(**Clean Architecture + taktyczne DDD**), z pełnym podziałem na domenę,
-przypadki użycia i infrastrukturę.
+Odjazdy w Trójmieście, przystanki na mapie i ulubione z notatkami. Przystanki
+są trzymane w lokalnej bazie (SQLite), więc aplikacja działa też bez zasięgu.
+Kod podzielony według **Clean Architecture + DDD** (domena, przypadki użycia,
+infrastruktura).
+
+## 🎬 Demo
+
+<a href="docs/demo.mp4"><img src="docs/demo-poster.jpg" width="240" alt="Obejrzyj demo"/></a>
+
+▶️ **[Obejrzyj demo (36 s)](docs/demo.mp4)** — synchronizacja przystanków,
+mapa, dodawanie ulubionych i lokalizacja GPS.
 
 ## ✨ Funkcje
 
@@ -56,14 +62,14 @@ przypadki użycia i infrastrukturę.
 <div align="center">
 <table>
   <tr>
-    <td align="center"><img src="docs/screenshots/01-odjazdy.png" width="190"/><br/><sub><b>Synchronizacja + wyszukiwarka</b></sub></td>
+    <td align="center"><img src="docs/screenshots/01-odjazdy.png" width="190"/><br/><sub><b>Synchronizacja przystanków</b></sub></td>
     <td align="center"><img src="docs/screenshots/02-mapa.png" width="190"/><br/><sub><b>Mapa przystanków</b></sub></td>
     <td align="center"><img src="docs/screenshots/03-popup.png" width="190"/><br/><sub><b>Dodawanie do ulubionych</b></sub></td>
   </tr>
   <tr>
     <td align="center"><img src="docs/screenshots/04-gps.png" width="190"/><br/><sub><b>Lokalizacja GPS</b></sub></td>
     <td align="center"><img src="docs/screenshots/05-konto.png" width="190"/><br/><sub><b>Konto i ulubione</b></sub></td>
-    <td align="center"><sub>🚍<br/>Gdańsk · Gdynia · Sopot</sub></td>
+    <td align="center"><img src="docs/screenshots/06-szukaj.png" width="190"/><br/><sub><b>Wyszukiwarka przystanków</b></sub></td>
   </tr>
 </table>
 </div>
