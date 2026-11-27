@@ -36,7 +36,7 @@ infrastruktura).
 
 ## 🎬 Demo
 
-<video src="https://github.com/przemekbladowski/stop-scout-mobile/raw/main/docs/demo.mp4" controls muted width="260" poster="docs/demo-poster.jpg"></video>
+<a href="https://github.com/przemekbladowski/stop-scout-mobile/raw/main/docs/demo.mp4"><img src="docs/demo.gif" width="240" alt="Demo Stop Scout"/></a>
 
 ▶️ **[Obejrzyj demo (36 s)](https://github.com/przemekbladowski/stop-scout-mobile/raw/main/docs/demo.mp4)** — synchronizacja przystanków, mapa, dodawanie ulubionych i lokalizacja GPS.
 
