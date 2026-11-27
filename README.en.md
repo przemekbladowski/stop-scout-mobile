@@ -35,10 +35,9 @@ The code follows **Clean Architecture + DDD** (domain, use cases, infrastructure
 
 ## 🎬 Demo
 
-<a href="docs/demo.mp4"><img src="docs/demo-poster.jpg" width="240" alt="Watch the demo"/></a>
+<video src="https://github.com/przemekbladowski/stop-scout-mobile/raw/main/docs/demo.mp4" controls muted width="260" poster="docs/demo-poster.jpg"></video>
 
-▶️ **[Watch the demo (36 s)](docs/demo.mp4)** — stop sync, map, adding
-favourites and GPS location.
+▶️ **[Watch the demo (36 s)](https://github.com/przemekbladowski/stop-scout-mobile/raw/main/docs/demo.mp4)** — stop sync, map, adding favourites and GPS location.
 
 ## ✨ Features
 
