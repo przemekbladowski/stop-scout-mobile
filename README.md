@@ -19,6 +19,8 @@ z mapą przystanków, ulubionymi i kontem użytkownika.
 
 [**⬇️ Pobierz APK**](https://expo.dev/artifacts/eas/aSflZqdF1soIIxhZTZdQzLXtHeL1MUXkJ0Zr0BaMjLw.apk) · [✨ Funkcje](#-funkcje) · [📱 Zrzuty](#-zrzuty-ekranu) · [🏛️ Architektura](#-architektura) · [🧪 Testy](#-testy) · [📦 Build](#-build-apk)
 
+<sub>🌐 <b>Polski</b> · <a href="README.en.md">English</a></sub>
+
 <br/>
 
 <img src="docs/hero.png" width="880" alt="Stop Scout — odjazdy ZTM na żywo i na mapie"/>
